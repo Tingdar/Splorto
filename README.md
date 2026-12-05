@@ -47,4 +47,19 @@ Open `case/Splorto-case-parametric.FCStd`. Set spreadsheet cell **B23** (alias `
 
 ## Firmware
 
+### Download and flash
+
+| Variant | Left half | Right half |
+| --- | --- | --- |
+| Splorto-4 | [Download left UF2](firmware/splorto-4_left-nice_nano_v2-zmk.uf2?raw=true) | [Download right UF2](firmware/splorto-4_right-nice_nano_v2-zmk.uf2?raw=true) |
+| Splorto-5 | [Download left UF2](firmware/splorto-5_left-nice_nano_v2-zmk.uf2?raw=true) | [Download right UF2](firmware/splorto-5_right-nice_nano_v2-zmk.uf2?raw=true) |
+
+Put each controller into its USB bootloader, then copy the matching UF2 onto the drive that appears. Flash both halves with the files for your variant.
+
+### Build from source
+
 The build matrix targets ZMK v0.3 and uses the `nice_nano_v2` board profile for both variants. On GitHub, go to **Actions → Build ZMK firmware → Run workflow** and download the UF2 for your variant and half from the build artifacts. The Splorto-5 left build enables ZMK Studio over USB. Splorto-4 uses the keymap in this repository.
+
+## Future PCB revision
+
+For a future Splorto revision with the MCU mounted directly on the PCB, use the [TR-60 KiCad design by hw-tinkerers](https://github.com/hw-tinkerers/TR-60) as a reference. Start with its schematic and PCB layout around the microcontroller.
