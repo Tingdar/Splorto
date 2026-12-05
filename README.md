@@ -45,6 +45,8 @@ License texts for bundled components are in [hardware/libraries/licenses](hardwa
 
 Open `case/Splorto-case-parametric.FCStd`. Set spreadsheet cell **B23** (alias `rows`) to **4** or **5**, recompute the model, and export the part you want to print as an STL.
 
+The [diode bending jig](tools/Diode-jig.FCStd) helps form the diode leads before soldering. The [TL3342 push-button models](hardware/libraries/3dmodels/Splorto.3dshapes) are available in STEP and WRL formats.
+
 ## Firmware
 
 ### Download and flash

@@ -18326,7 +18326,7 @@
 			(uuid "3ee2b294-c4e8-4c55-b06b-9da5956b3b9a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TL3342.wrl"
+		(model "${KIPRJMOD}/../libraries/3dmodels/Splorto.3dshapes/SW_SPST_TL3342.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19650,7 +19650,7 @@
 			(uuid "2764310c-dff7-4d92-995d-c44bbd305e00")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TL3342.wrl"
+		(model "${KIPRJMOD}/../libraries/3dmodels/Splorto.3dshapes/SW_SPST_TL3342.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
